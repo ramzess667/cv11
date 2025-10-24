@@ -97,7 +97,6 @@ for (top, right, bottom, left), face_encoding in zip(face_locations, face_encodi
     cv2.rectangle(test_image_cv, (left, top), (right, bottom), (0, 255, 0), 2)
     cv2.putText(test_image_cv, name, (left, top - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0, 255, 0), 2)
 
-# Показываем результат
 cv2.imshow("Распознавание лиц", test_image_cv)
 while True:
     if cv2.waitKey(1) & 0xFF == ord(' '):
